@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Tektur:wght@400..900&display=swap');
+
+
+.hero {
+    height: 70vh;
+    background-color: rgb(247, 247, 247);
+    ;
+}
+
+.heroOne {
+    background-image: url('https://images.deliveryhero.io/image/foodpanda/web-acquisition/home_NC_web/home_img_left_foodpanda.png?width=632&dpi=1');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 70vh;
+}
+
+.heroTwo p {
+    color: rgb(51, 51, 51);
+    font-size: 34px;
+    font-weight: 900;
+}
+
+.heroThree {
+    background-image: url('../pic1.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 70vh;
+}
+
+.searchBar {
+    padding: 15px;
+    background-color: white;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 20px 0 #00000033, 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    display: flex;
+    border: 1px solid rgb(217, 217, 217);
+
+}
+
+.serachInput{
+    border: 1px solid rgb(211, 211, 211);
+    border-radius: 10px;
+    margin-right: 10px;
+    padding: 3px;
+}
+
+
+
+
+.searchBar input {
+    height: 50px;
+    width: 320px;
+    border-radius: 8px;
+    outline: none;
+    border: none;
+}
+
+.findFood {
+    background-color: rgb(230, 157, 22);
+    width: 82px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+}
+
+.findFood:hover {
+    width: 85px;
+    height: 55px;
+    background-color: rgb(161, 110, 16);
+}
+
+.hoverI{
+    color: rgb(103, 103, 103);
+     margin-right: 10px;
+     font-size: 14px;
+
+}
+
+.hoverI:hover{
+    color: rgb(230, 157, 22);
+}

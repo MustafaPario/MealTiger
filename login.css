@@ -1,0 +1,85 @@
+.form-container {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 28px;
+    color: #333;
+  }
+  
+  form {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+  
+  .form-group {
+    margin-bottom: 20px;
+  }
+  
+  label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #555;
+  }
+  
+  input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+    background-color: #fafafa;
+    transition: border-color 0.3s;
+  }
+  
+  input:focus {
+    border-color: rgb(207, 141, 19);
+    outline: none;
+  }
+  
+  button {
+    padding: 14px;
+    background-color: rgb(230, 157, 22);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  button:hover {
+    background-color: rgb(195, 132, 16);
+  }
+  
+  button:active {
+    background-color: rgb(230, 157, 22);
+  }
+  
+  .forgot-password {
+    margin-top: 15px;
+    text-align: center;
+  }
+  
+  .forgot-password a {
+    text-decoration: none;
+    color: rgb(230, 157, 22);
+    font-size: 14px;
+  }
+  
+  .forgot-password a:hover {
+    text-decoration: underline;
+  }
